@@ -1,9 +1,9 @@
 class Fileops < Formula
   desc "Private, offline file converter for macOS: drag a file, tap a key, pick a format"
   homepage "https://github.com/Garvit-Agr/fileops"
-  url "https://github.com/Garvit-Agr/fileops/archive/refs/tags/v0.1.0.tar.gz"
-  version "0.1.0"
-  sha256 "33e5153eae651bce372e40c893b75ac376b98be3a802b9895cf9b41da4ba1a14"
+  url "https://github.com/Garvit-Agr/fileops/archive/refs/tags/v0.1.1.tar.gz"
+  version "0.1.1"
+  sha256 "d442810fd6ce4682e27b1ba1d29115e8658748a768de70d571084038d6c258eb"
   license "MIT"
 
   depends_on "pkgconf" => :build
